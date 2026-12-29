@@ -1,0 +1,12 @@
+# Compiled executable (distributed via GitHub Releases)
+RobocopyGUI.exe
+*.exe
+*.pdb
+
+# Build / editor artifacts
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.log
